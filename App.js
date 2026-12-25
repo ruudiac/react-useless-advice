@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 export default function App() {
 
   const [fact, getFact] = useState("");
@@ -9,6 +9,10 @@ export default function App() {
    getFact(data.text);
    setCount(count+1);
   }
+
+  useEffect(function() {
+    getData()
+  },[]);
 
   return (
   <div>
